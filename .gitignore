@@ -1,18 +1,39 @@
-/node_modules
+# Dependencies
+/vendor/
+node_modules/
+
+# Build artifacts
 /public/build
 /public/hot
 /public/storage
+public_html/storage
+public_html/hot
+
+# Storage
 /storage/*.key
-/vendor
+/storage/pail
+public/storage
+app/storage/
+
+# Environment variables
 .env
 .env.backup
 .env.production
+
+# Development
 .phpunit.result.cache
+.phpactor.json
 Homestead.json
 Homestead.yaml
 auth.json
-npm-debug.log
-yarn-error.log
+/.vagrant
 /.fleet
 /.idea
 /.vscode
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Laravel 4 specific
+bootstrap/compiled.php
